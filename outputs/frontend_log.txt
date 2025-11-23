@@ -1,0 +1,72 @@
+Timestamp: 2025-11-06 10:37:56.557617
+Question: What is segmentation fault?
+Audio File: outputs/audio_records/What_is_segmentation_fault_20251106_103432.wav
+Transcript: Hello, hello. My existing, my existing. One, one, one, one, one. My texting. One, one, one. More trees. Hello. Hello. Where are your songs from the beginning? 60 seconds. It's as big as the one negative. I don't want to put that, sir. When you need me 60 seconds. Where you're taking one? One, two, three. Where you come from? I don't want to say anything.
+Score: 0.02
+------------------------------------------------------------
+Timestamp: 2025-11-06 10:47:41.224373
+Question: Name RAID levels.
+Audio File: outputs/audio_records/Name_RAID_levels._20251106_104052.wav
+Transcript: aved 됐 besi
+Score: 1.21
+------------------------------------------------------------
+Timestamp: 2025-11-06 11:01:04.204976
+Question: What is deadlock avoidance?
+Audio File: outputs/audio_records/What_is_deadlock_avoidance_20251106_105941.wav
+Transcript: It is a technique used in operating system to prevent deadlobes by ensuring the system never enters the unsafe state. I think that's the best. We'll take the 10th floor. Come on. I think we'll take the 10th floor. We'll take the 10th floor. We'll take the 10th floor. We'll take the 10th floor. We'll take the 10th floor. We'll take the 10th floor. We'll take the 10th floor. We'll take the 10th floor.
+Score: 2.1
+------------------------------------------------------------
+Timestamp: 2025-11-06 11:15:23.498490
+Question: What are process states?
+Audio File: outputs/audio_records/What_are_process_states_20251106_111409.wav
+Transcript: New ready, running, weight, carbonated.
+Score: 4.48
+------------------------------------------------------------
+Timestamp: 2025-11-06 11:19:28.269845
+Question: What is priority scheduling?
+Audio File: outputs/audio_records/What_is_priority_scheduling_20251106_111642.wav
+Transcript: Priority schedule runs the process with the highest priority next. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right. I'm going to put it on the right.
+Score: 5.29
+------------------------------------------------------------
+Timestamp: 2025-11-06 11:29:54.733361
+Question: What is a critical section?
+Audio File: outputs/audio_records/What_is_a_critical_section_20251106_112427.wav
+Transcript: A segment of code that accesses shared resources and must be executed exclusively.
+Score: 10.0
+------------------------------------------------------------
+Timestamp: 2025-11-06 11:43:22.663105
+Question: What is inode?
+Audio File: outputs/audio_records/What_is_inode_20251106_114003.wav
+Transcript: Meta data, structure, storing file information like permission, ownership and pointers.
+Score: 8.81
+------------------------------------------------------------
+Timestamp: 2025-11-06 15:34:16.125501
+Question: What is deadlock prevention?
+Audio File: outputs/audio_records/What_is_deadlock_prevention_20251106_153042.wav
+Transcript: Deadlock prevention is to manage the resources.
+Score: 6.49
+------------------------------------------------------------
+Timestamp: 2025-11-21 22:30:22.512929
+Question: Examples of system calls?
+Audio File: outputs/audio_records/Examples_of_system_calls_20251121_223003.wav
+Transcript: Thank you very much, thank you very much, thank you very much, thank you very much, thank you very much, thank you very much, thank you very much.
+ASR_conf: 0.947
+Semantic: 0.09821504354476929
+Score: 0.98
+------------------------------------------------------------
+Timestamp: 2025-11-21 23:11:12.013424
+Question: What is a user thread?
+Audio File: outputs/audio_records/What_is_a_user_thread_20251121_231053.wav
+Transcript: A thread is managed in user space without kernel involvement for context switching.
+ASR_conf: 0.963
+Semantic: 0.9805237650871277
+Score: 9.81
+------------------------------------------------------------
+Timestamp: 2025-11-22 01:00:26.459696
+Question: What is a user thread?
+Audio File: outputs/audio_records/What_is_a_user_thread_20251122_010008.wav
+Transcript: The user track is managed in user space with a kernel involvement for context switching.
+ASR_conf: 0.948
+Semantic: 0.7209423780441284
+Score: 7.21
+------------------------------------------------------------

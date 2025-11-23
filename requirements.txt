@@ -1,0 +1,13 @@
+pandas
+numpy
+tqdm
+sounddevice
+wavio
+openai-whisper
+sentence-transformers
+scikit-learn
+torch
+matplotlib
+streamlit
+scipy
+librosa

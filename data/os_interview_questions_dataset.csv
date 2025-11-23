@@ -1,0 +1,1002 @@
+ID,Question,Answer
+1,What is an operating system?,"An OS is system software that manages hardware, software resources, and provides services for computer programs."
+2,Name the main functions of an operating system.,"Functions include process management, memory management, file system management, device management, and security."
+3,What is a process?,"A process is a program in execution, including program counter, registers, and variables."
+4,What is a thread?,A thread is the smallest unit of a process that can be scheduled and executed independently.
+5,What is the difference between process and thread?,"A process is an independent program with its own memory, while a thread shares memory within a process and is lighter."
+6,What is multitasking?,Multitasking allows multiple processes to run simultaneously on a CPU by managing execution through scheduling.
+7,What is time-sharing?,Time-sharing allows multiple users to use a system simultaneously by rapidly switching CPU time among processes.
+8,What is context switching?,Context switching is saving the state of a process and loading the state of another process so the CPU can switch between them.
+9,What is a kernel?,"The kernel is the core part of an OS that manages system resources, process scheduling, memory, and hardware communication."
+10,Differentiate between monolithic and microkernel OS.,Monolithic OS has all services in one kernel; microkernel OS keeps minimal services in kernel and others in user space for modularity.
+11,What is virtual memory?,Virtual memory is memory management technique that gives an application the illusion of large continuous memory using disk space.
+12,What is paging?,Paging divides memory into fixed-size pages to eliminate fragmentation and map virtual memory to physical memory.
+13,What is segmentation?,"Segmentation divides memory into variable-sized segments based on logical divisions of a program, like code, data, stack."
+14,What is a page fault?,"A page fault occurs when a program accesses a page not currently in physical memory, triggering loading from disk."
+15,Explain demand paging.,"Demand paging loads a page into memory only when it is required by the process, reducing memory usage."
+16,What is thrashing?,Thrashing occurs when excessive page swapping reduces system performance due to lack of sufficient memory.
+17,What is a deadlock?,Deadlock is a situation where processes are waiting indefinitely for resources held by each other.
+18,Name the necessary conditions for deadlock.,"Mutual exclusion, hold and wait, no preemption, circular wait."
+19,What is process scheduling?,Process scheduling is deciding the order of execution of processes using algorithms to maximize CPU utilization.
+20,Name CPU scheduling algorithms.,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+21,Explain FCFS scheduling.,First-Come-First-Serve schedules processes in the order they arrive.
+22,Explain SJF scheduling.,Shortest Job First schedules the process with the smallest execution time next.
+23,What is preemptive scheduling?,Preemptive scheduling allows a running process to be interrupted and replaced by a higher-priority process.
+24,What is non-preemptive scheduling?,Non-preemptive scheduling does not interrupt a running process until it finishes or voluntarily yields CPU.
+25,What is round-robin scheduling?,"Round-robin scheduling assigns fixed time slices to processes in cyclic order, ensuring fairness."
+26,What is priority scheduling?,Priority scheduling runs the process with the highest priority next.
+27,What is starvation in CPU scheduling?,Starvation occurs when low-priority processes never get CPU due to constant high-priority process arrival.
+28,What is aging in scheduling?,Aging gradually increases priority of waiting processes to prevent starvation.
+29,What is a semaphore?,"A semaphore is a synchronization tool used to control access to shared resources, typically using integer counters."
+30,What is the difference between binary and counting semaphore?,"Binary semaphore can take 0 or 1 (mutual exclusion), counting semaphore can take any integer value for multiple resources."
+31,What is a mutex?,Mutex (mutual exclusion) is a locking mechanism ensuring that only one thread accesses a resource at a time.
+32,What is the difference between mutex and semaphore?,"Mutex is for mutual exclusion with ownership, semaphore can allow multiple processes and has no ownership."
+33,Explain producer-consumer problem.,"A classic synchronization problem where producers generate data and consumers use it, requiring proper synchronization to avoid race conditions."
+34,What is a race condition?,"Race condition occurs when multiple processes access shared data simultaneously, leading to inconsistent results."
+35,What is critical section problem?,Critical section problem involves ensuring only one process executes a critical section at a time to prevent conflicts.
+36,What is busy waiting?,"Busy waiting occurs when a process continuously checks a condition instead of sleeping, wasting CPU cycles."
+37,What is a monitor in OS?,A monitor is a high-level synchronization construct that allows safe access to shared resources by multiple threads.
+38,What is inter-process communication (IPC)?,"IPC allows processes to exchange data using methods like message passing, shared memory, pipes, and sockets."
+39,Name types of IPC.,"Shared memory, message passing, pipes, sockets, and signals."
+40,What is a pipe in OS?,"Pipe is a unidirectional communication channel between processes, usually in producer-consumer style."
+41,What is shared memory?,Shared memory allows multiple processes to access the same memory region for faster communication.
+42,What is message passing?,"Message passing allows processes to communicate by sending and receiving messages, suitable for distributed systems."
+43,What is a file system?,"A file system manages how data is stored, organized, and accessed on storage devices."
+44,What are types of file access methods?,"Sequential access, direct (random) access, and indexed access."
+45,What is virtual file system (VFS)?,VFS is an abstraction layer that allows the OS to support multiple types of file systems in a uniform way.
+46,What is fragmentation?,Fragmentation occurs when memory or disk space is used inefficiently. Types: internal and external fragmentation.
+47,What is compaction in memory management?,Compaction is combining free memory spaces to form larger contiguous blocks to reduce external fragmentation.
+48,What is swapping?,Swapping moves processes between main memory and secondary storage to free memory for other processes.
+49,Explain the difference between cache and virtual memory.,"Cache is a small, fast memory storing frequently accessed data, while virtual memory extends physical memory using disk."
+50,What is a bootloader?,A bootloader is a program that loads the operating system into memory during system startup.
+51,What is a system call?,A system call is an interface for programs to request services from the OS kernel.
+52,Give examples of system calls.,"Examples: open(), read(), write(), fork(), exec(), wait(), exit()."
+53,What is the difference between user mode and kernel mode?,User mode has restricted access; kernel mode has full access to hardware and system resources.
+54,What is fork in OS?,fork() creates a new process by duplicating the calling process.
+55,What is exec in OS?,exec() replaces the current process image with a new program.
+56,What is zombie process?,A zombie process has completed execution but still has an entry in the process table to store exit status.
+57,What is orphan process?,"An orphan processs parent terminates before it, and it is adopted by the init process."
+58,What is init process?,"Init is the first process started by the kernel at boot, responsible for starting system services."
+59,What are the different states of a process?,"New, Ready, Running, Waiting (Blocked), Terminated."
+60,What is a ready queue?,Ready queue holds all processes in main memory that are ready to execute.
+61,What is a waiting queue?,Waiting queue holds processes waiting for I/O or other events.
+62,What is I/O scheduling?,I/O scheduling determines the order in which I/O operations are processed to improve efficiency.
+63,Name I/O scheduling algorithms.,"FCFS, SSTF (Shortest Seek Time First), SCAN, C-SCAN, LOOK, C-LOOK."
+64,What is demand-paged virtual memory?,Only pages required by a process are loaded into memory on demand.
+65,What is copy-on-write?,Copy-on-write delays copying of shared resources until a modification occurs.
+66,What is a swap space?,Swap space is disk space used to temporarily hold memory pages that cannot fit in RAM.
+67,What is a boot process?,Boot process is the sequence of steps to start a computer and load the OS.
+68,What is a real-time operating system (RTOS)?,RTOS is an OS designed to handle time-critical tasks with predictable response times.
+69,What is the difference between hard and soft RTOS?,Hard RTOS guarantees task completion within a deadline; soft RTOS aims for best-effort timing.
+70,What is a distributed operating system?,A distributed OS manages resources and processes across multiple networked computers as a single system.
+71,What is a network operating system?,"NOS provides services to computers connected in a network, like file sharing and printer access."
+72,What is a microkernel?,"Microkernel contains minimal core services like communication, scheduling, and memory management."
+73,What is a monolithic kernel?,Monolithic kernel contains all OS services in one large block of code running in kernel mode.
+74,What is a hybrid kernel?,Hybrid kernel combines features of microkernel and monolithic kernel for performance and modularity.
+75,What is paging vs segmentation?,Paging uses fixed-size blocks; segmentation uses variable-size logical divisions of memory.
+76,What is page replacement?,Page replacement selects which memory pages to swap out when new pages are needed.
+77,Name page replacement algorithms.,"FIFO, LRU (Least Recently Used), Optimal, Clock."
+78,Explain FIFO page replacement.,FIFO removes the oldest page in memory first when replacement is needed.
+79,Explain LRU page replacement.,LRU removes the page that has not been used for the longest time.
+80,What is the working set model?,Working set model keeps track of pages recently used to reduce page faults.
+81,What is segmentation fault?,Segmentation fault occurs when a process accesses memory it is not allowed to.
+82,What is a memory leak?,"Memory leak occurs when a program allocates memory but fails to release it, reducing available memory."
+83,What is demand segmentation?,Only the required segment of a program is loaded into memory when needed.
+84,What is a superblock in file systems?,"Superblock contains metadata about the file system, like size, free blocks, and inode count."
+85,What is an inode?,"Inode stores metadata about a file, like permissions, ownership, and pointers to data blocks."
+86,What are types of file systems?,"FAT, NTFS, ext2/ext3/ext4, HFS, APFS, XFS."
+87,What is journaling in file systems?,Journaling logs changes before writing to the main file system to prevent corruption after crashes.
+88,What is RAID?,RAID (Redundant Array of Independent/Inexpensive Disks) combines multiple disks for redundancy and performance.
+89,Name RAID levels.,"RAID 0, 1, 5, 6, 10 (1+0)."
+90,What is a thread pool?,Thread pool is a collection of pre-created threads to perform tasks efficiently without creating threads repeatedly.
+91,What is a real-time process?,Real-time process must complete within strict timing constraints.
+92,What is the difference between asynchronous and synchronous I/O?,Synchronous I/O waits for operation completion; asynchronous I/O allows the process to continue execution.
+93,What is paging vs swapping?,Paging transfers pages between disk and memory; swapping moves entire processes.
+94,What is loadable kernel module?,A kernel module can be dynamically loaded/unloaded without rebooting the OS.
+95,What is a daemon?,A daemon is a background process that runs without user interaction.
+96,What is bootstrapping?,Bootstrapping is the process of loading the OS into memory from firmware.
+97,What is slab allocation in memory management?,Slab allocation caches memory objects for efficient allocation and deallocation.
+98,What is a spinlock?,"Spinlock is a lock where a process waits in a loop (""spins"") until it acquires the lock."
+99,What is a distributed file system?,Distributed file system stores and accesses files across multiple machines transparently.
+100,What is kernel panic?,Kernel panic occurs when the OS detects a fatal error from which it cannot safely recover.
+,,
+101,What is demand paging?,"Pages are loaded into memory only when referenced, reducing memory usage."
+102,What is the difference between logical and physical address?,Logical address is generated by the CPU; physical address is the actual location in memory.
+103,What is address binding?,"Address binding maps logical addresses to physical addresses. It can occur at compile time, load time, or runtime."
+104,What is dynamic loading?,Dynamic loading loads a routine into memory only when it is called.
+105,What is dynamic linking?,Dynamic linking links library routines at runtime rather than at compile time.
+106,What is a race condition?,"A race condition occurs when multiple processes access shared data concurrently, causing unpredictable results."
+107,What is mutual exclusion?,Mutual exclusion ensures that only one process can access a critical section at a time.
+108,What is the difference between preemptive and non-preemptive scheduling?,Preemptive scheduling allows interruption of processes; non-preemptive waits until a process finishes or blocks.
+109,What is multilevel queue scheduling?,"Processes are divided into queues based on priority or type, each with its own scheduling algorithm."
+110,What is multilevel feedback queue scheduling?,"Processes can move between queues based on behavior, allowing flexibility and fairness."
+111,What is aging in CPU scheduling?,Aging gradually increases the priority of waiting processes to prevent starvation.
+112,What is the difference between internal and external fragmentation?,Internal fragmentation wastes memory inside allocated blocks; external fragmentation occurs when free memory is split into small non-contiguous blocks.
+113,What is a file descriptor?,A file descriptor is an integer handle used to access files or I/O streams.
+114,What is the difference between a process and a program?,A program is a passive set of instructions; a process is a running instance of a program.
+115,What is the difference between cooperative and preemptive multitasking?,Cooperative multitasking relies on processes to yield control; preemptive multitasking allows OS to forcibly switch processes.
+116,What is a kernel thread?,A kernel thread is managed by the OS kernel and has full access to system resources.
+117,What is a user thread?,A user thread is managed in user space without kernel involvement for context switching.
+118,What are the advantages of multithreading?,"Efficient CPU utilization, faster execution, better responsiveness, and resource sharing."
+119,What is a thread context switch?,Switching the CPU from one thread to another within the same process or between processes.
+120,What is a process control block (PCB)?,"PCB stores process information, including state, program counter, CPU registers, memory limits, and I/O status."
+121,What is a critical section?,A segment of code that accesses shared resources and must be executed exclusively.
+122,What are the methods to handle critical section problem?,"Disabling interrupts, mutexes, semaphores, monitors."
+123,What is Petersonýs solution?,A software-based algorithm for mutual exclusion between two processes using flags and turn variable.
+124,What is a counting semaphore?,Semaphore with integer value that allows multiple processes to access shared resources simultaneously.
+125,What is the difference between a counting semaphore and a binary semaphore?,Binary semaphore allows one process; counting semaphore allows multiple processes.
+126,What is busy waiting?,"Continuously checking a condition in a loop instead of sleeping, wasting CPU cycles."
+127,What is a deadlock prevention?,Ensuring at least one necessary condition for deadlock cannot hold.
+128,What is deadlock avoidance?,"Dynamically checks resource allocation to avoid unsafe states (e.g., Banker's Algorithm)."
+129,What is the Banker's Algorithm?,A deadlock avoidance algorithm that checks if resource allocation leads to a safe state.
+130,What is deadlock detection?,OS periodically checks for deadlocks and recovers if necessary.
+131,What is deadlock recovery?,Techniques include terminating processes or preempting resources to resolve deadlocks.
+132,What is paging?,Dividing memory into fixed-size pages for efficient allocation and mapping virtual memory.
+133,What is the difference between paging and segmentation?,Paging uses fixed-size pages; segmentation uses variable-size logical segments.
+134,What is a page fault?,"Occurs when a process accesses a page not in memory, triggering loading from disk."
+135,What is demand paging?,Loading a page into memory only when it is needed by a process.
+136,What is a working set?,The set of pages actively used by a process to minimize page faults.
+137,What is thrashing?,Excessive page swapping that slows down system performance.
+138,What is the difference between logical and physical memory?,Logical memory is generated by CPU; physical memory is actual RAM location.
+139,What is a swap space?,Disk space used to hold pages temporarily when RAM is full.
+140,What is copy-on-write?,Memory optimization where copies of a resource are made only when modified.
+141,What is virtual memory?,Provides an abstraction of memory using disk storage to extend physical RAM.
+142,What is segmentation fault?,"Accessing unauthorized memory, causing a runtime error."
+143,What is a superblock?,Metadata in a file system that stores information about disk layout and free space.
+144,What is an inode?,"Stores metadata for a file, including permissions, ownership, and data block pointers."
+145,What is the difference between FAT and NTFS?,"FAT is simpler, less secure; NTFS supports permissions, journaling, and large files."
+146,What is journaling in file systems?,Logging changes before writing to prevent corruption after crashes.
+147,What is RAID?,Redundant Array of Independent Disks for redundancy and performance.
+148,What are RAID levels?,"RAID 0, 1, 5, 6, 10."
+149,What is a device driver?,Software that allows the OS to communicate with hardware devices.
+150,What is I/O buffering?,Temporarily storing I/O data in memory to improve performance.
+151,What is the difference between block and character devices?,Block devices transfer data in fixed-size blocks; character devices transfer byte by byte.
+152,What is direct memory access (DMA)?,DMA allows devices to access memory directly without CPU involvement.
+153,What is spooling?,"Holding data temporarily for devices to process at their own speed (e.g., print spooler)."
+154,What is a bootloader?,Program that loads the OS into memory during system startup.
+155,What is system call?,Interface for programs to request OS services.
+156,What are types of system calls?,"Process control, file management, device management, information maintenance, communication."
+157,What is fork()?,Creates a new process by duplicating the calling process.
+158,What is exec()?,Replaces the current process image with a new program.
+159,What is a zombie process?,Completed process that still occupies process table entry.
+160,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+161,What is init process?,First process started by kernel during boot to initialize the system.
+162,What are process states?,"New, Ready, Running, Waiting, Terminated."
+163,What is ready queue?,Holds processes ready to execute in main memory.
+164,What is waiting queue?,Holds processes waiting for I/O or events.
+165,What is I/O scheduling?,Determines order of I/O operation execution for efficiency.
+166,Name I/O scheduling algorithms.,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+167,What is the difference between synchronous and asynchronous I/O?,Synchronous waits for completion; asynchronous allows concurrent execution.
+168,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical operations."
+169,Difference between hard and soft RTOS?,Hard RTOS guarantees deadlines; soft RTOS is best-effort.
+170,What is a distributed OS?,Manages resources across multiple networked computers as a single system.
+171,What is a network OS?,Provides network services like file sharing and communication.
+172,What is a microkernel?,Minimal core OS services with other services in user space.
+173,What is a monolithic kernel?,All OS services run in kernel space.
+174,What is a hybrid kernel?,Combines microkernel modularity with monolithic performance.
+175,What is a kernel module?,Loadable component that extends kernel functionality.
+176,What is daemon process?,Background process running without direct user interaction.
+177,What is bootstrapping?,Process of loading OS into memory from firmware.
+178,What is slab allocation?,Memory management technique that caches frequently used objects.
+179,What is spinlock?,Lock where a process waits actively in a loop until resource is free.
+180,What is distributed file system?,Files stored across multiple machines accessible transparently.
+181,What is kernel panic?,Fatal OS error from which the system cannot safely recover.
+182,What is loadable kernel module (LKM)?,Kernel code that can be loaded/unloaded dynamically without reboot.
+183,What is kernel preemption?,Allowing kernel tasks to be interrupted for higher-priority tasks.
+184,What is memory-mapped I/O?,Maps device memory into process address space for direct access.
+185,What is page table?,Data structure mapping virtual addresses to physical addresses.
+186,What is inverted page table?,Single page table mapping physical frames to virtual addresses to save memory.
+187,What is TLB (Translation Lookaside Buffer)?,Cache that stores recent virtual-to-physical address mappings.
+188,What is segmentation fault?,Error when accessing invalid memory.
+189,What is demand segmentation?,Loading segments only when required.
+190,What is a superblock?,Stores metadata about file system.
+191,What is journaling?,Logs updates before writing to disk to prevent corruption.
+192,What is FAT?,"File Allocation Table, a simple file system format."
+193,What is NTFS?,"New Technology File System with security, journaling, and large file support."
+194,What is inode?,"Metadata structure storing file info like permissions, ownership, and pointers."
+195,What is RAID?,Combines multiple disks for redundancy or performance.
+196,What is DMA?,Direct Memory Access allows devices to read/write memory directly.
+197,What is a pipe?,Unidirectional communication channel between processes.
+198,What is a socket?,Endpoint for bidirectional network communication.
+199,What is IPC (inter-process communication)?,"Mechanisms for processes to exchange data (shared memory, message passing)."
+200,What is message passing?,"Processes communicate by sending and receiving messages, suitable for distributed systems."
+201,What is shared memory in IPC?,Shared memory allows multiple processes to access the same memory region for faster communication.
+202,What is a message queue?,Message queue is an IPC mechanism where messages are stored in a queue for processes to read.
+203,What is a semaphore in OS?,A semaphore is a synchronization tool using counters to control access to shared resources.
+204,What is the difference between counting and binary semaphore?,Counting semaphore allows multiple accesses; binary semaphore allows one process at a time.
+205,What is a mutex?,Mutex (mutual exclusion) allows only one thread to access a resource at a time.
+206,What is the difference between mutex and semaphore?,Mutex has ownership and allows single access; semaphore may allow multiple processes and has no ownership.
+207,What is deadlock?,Deadlock occurs when processes are waiting indefinitely for resources held by each other.
+208,What are the necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+209,What is deadlock prevention?,Ensuring at least one of the necessary conditions for deadlock cannot occur.
+210,What is deadlock avoidance?,"Dynamically checks if resource allocation keeps the system in a safe state (e.g., Banker's Algorithm)."
+211,What is deadlock detection?,OS periodically checks for deadlocks and takes recovery actions if found.
+212,What is deadlock recovery?,Resolving deadlocks by terminating processes or preempting resources.
+213,What is process synchronization?,Coordination of processes to ensure correct execution when accessing shared resources.
+214,What is a critical section problem?,Ensuring that only one process accesses shared resources at a time to prevent conflicts.
+215,What is busy waiting?,Continuously checking a condition while waiting instead of sleeping.
+216,What is Petersonýs solution?,Software-based algorithm to ensure mutual exclusion between two processes using flags and turn variable.
+217,What is spinlock?,Lock where a process waits actively in a loop until it can acquire the lock.
+218,What is a kernel thread?,"Thread managed and scheduled by the kernel, with access to system resources."
+219,What is a user thread?,Thread managed in user space without kernel intervention.
+220,What are advantages of multithreading?,"Faster execution, better CPU utilization, responsiveness, and resource sharing."
+221,What is thread context switch?,Switching the CPU from one thread to another within the same or different processes.
+222,What is process control block (PCB)?,"PCB stores information about process state, program counter, registers, memory, and I/O."
+223,What are the states of a process?,"New, Ready, Running, Waiting (Blocked), Terminated."
+224,What is a ready queue?,Holds all processes in main memory that are ready to execute.
+225,What is a waiting queue?,Holds processes waiting for I/O or events.
+226,What is CPU scheduling?,Method by which OS decides the order of process execution to optimize performance.
+227,Name CPU scheduling algorithms.,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+228,What is FCFS scheduling?,First-Come-First-Serve schedules processes in arrival order.
+229,What is SJF scheduling?,Shortest Job First schedules the process with the shortest execution time next.
+230,What is preemptive scheduling?,Allows running process to be interrupted by higher-priority process.
+231,What is non-preemptive scheduling?,Running process cannot be interrupted until it finishes or blocks.
+232,What is round-robin scheduling?,Assigns fixed time slices to processes in cyclic order for fairness.
+233,What is priority scheduling?,Executes process with highest priority first.
+234,What is starvation?,Low-priority processes never get CPU due to constant high-priority process arrival.
+235,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+236,What is multilevel queue scheduling?,"Divides processes into queues based on priority or type, each with its own scheduling."
+237,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior to ensure fairness and efficiency.
+238,What is a file system?,"Manages how data is stored, organized, and accessed on storage devices."
+239,What are file access methods?,"Sequential access, direct (random) access, indexed access."
+240,What is virtual file system (VFS)?,Abstraction layer allowing OS to support multiple file systems uniformly.
+241,What is fragmentation?,Inefficient use of memory or disk space. Types: internal and external.
+242,What is compaction?,Combining free memory spaces into larger contiguous blocks to reduce external fragmentation.
+243,What is swapping?,Moving processes between main memory and disk to free memory.
+244,Difference between cache and virtual memory?,"Cache is small, fast memory storing frequently accessed data; virtual memory extends RAM using disk."
+245,What is bootloader?,Program that loads the OS into memory during startup.
+246,What is system call?,Interface for programs to request OS services.
+247,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+248,Difference between user mode and kernel mode?,User mode has restricted access; kernel mode has full hardware access.
+249,What is fork()?,Creates a new process by duplicating the calling process.
+250,What is exec()?,Replaces current process image with a new program.
+251,What is zombie process?,Process that has finished execution but still occupies process table entry.
+252,What is orphan process?,Process whose parent has terminated; adopted by init process.
+253,What is init process?,First process started by kernel to initialize system.
+254,What is I/O scheduling?,Determines order of I/O operations to improve efficiency.
+255,Name I/O scheduling algorithms.,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+256,What is synchronous I/O?,Process waits for I/O operation completion.
+257,What is asynchronous I/O?,Process continues execution while I/O operation happens.
+258,What is real-time operating system (RTOS)?,"OS designed for predictable, time-critical task execution."
+259,Difference between hard and soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+260,What is distributed operating system?,Manages resources and processes across multiple machines as one system.
+261,What is network operating system (NOS)?,Provides network services like file sharing and communication.
+262,Difference between monolithic and microkernel?,Monolithic has all services in kernel; microkernel keeps minimal services in kernel and others in user space.
+263,What is hybrid kernel?,Combines microkernel modularity with monolithic performance.
+264,What is a loadable kernel module (LKM)?,Kernel component that can be loaded/unloaded dynamically.
+265,What is daemon process?,Background process running without user interaction.
+266,What is bootstrapping?,Loading OS into memory from firmware.
+267,What is slab allocation?,Memory allocation technique caching frequently used objects.
+268,What is spinlock?,Process waits actively in loop until resource is free.
+269,What is distributed file system?,Files stored across multiple machines accessible transparently.
+270,What is kernel panic?,Fatal OS error from which the system cannot safely recover.
+271,What is memory-mapped I/O?,Maps device memory into process address space for direct access.
+272,What is page table?,Maps virtual addresses to physical addresses.
+273,What is inverted page table?,Single table mapping physical frames to virtual addresses to save memory.
+274,What is TLB?,"Translation Lookaside Buffer, caches recent virtual-to-physical address mappings."
+275,What is segmentation fault?,Accessing unauthorized memory causing runtime error.
+276,What is demand segmentation?,Loading only required segments into memory.
+277,What is a superblock?,Metadata about file system layout and free space.
+278,What is journaling?,Logging changes before writing to disk to prevent corruption.
+279,What is FAT?,Simple File Allocation Table system.
+280,What is NTFS?,"File system with security, journaling, and large file support."
+281,What is inode?,"Stores metadata like permissions, ownership, and pointers to data blocks."
+282,What is RAID?,Combines multiple disks for redundancy or performance.
+283,What are RAID levels?,"RAID 0, 1, 5, 6, 10."
+284,What is DMA?,Direct Memory Access allows devices to read/write memory without CPU.
+285,What is a pipe?,Unidirectional communication channel between processes.
+286,What is a socket?,Endpoint for bidirectional network communication.
+287,What is IPC?,"Mechanisms for inter-process communication (shared memory, message passing)."
+288,What is shared memory in IPC?,Allows multiple processes to access same memory region.
+289,What is a message queue?,IPC mechanism storing messages in a queue for processes.
+290,What is semaphore in OS?,Synchronization tool using counters to control access.
+291,Difference between counting and binary semaphore?,Counting allows multiple accesses; binary allows single access.
+292,What is mutex?,Mutual exclusion lock for one process/thread access at a time.
+293,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple processes and no ownership.
+294,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+295,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+296,What is deadlock prevention?,Preventing at least one necessary condition for deadlock.
+297,What is deadlock avoidance?,Allocating resources to maintain system in safe state (Banker's Algorithm).
+298,What is deadlock detection?,Periodic checks for deadlocks with recovery mechanisms.
+299,What is deadlock recovery?,Resolving deadlocks by terminating processes or preempting resources.
+300,What is process synchronization?,Coordination of processes accessing shared resources to ensure correct execution.
+301,What is a critical section?,Segment of code that accesses shared resources and must execute exclusively.
+302,What are methods to solve critical section problem?,"Disabling interrupts, mutexes, semaphores, monitors."
+303,What is Petersonýs solution?,Software algorithm for mutual exclusion between two processes using flags and turn variable.
+304,What is a spinlock?,Lock where process waits actively in a loop until resource is free.
+305,What is a kernel thread?,Thread managed by kernel with access to system resources.
+306,What is a user thread?,Thread managed in user space without kernel intervention.
+307,What are advantages of multithreading?,"Faster execution, better CPU utilization, responsiveness, resource sharing."
+308,What is thread context switch?,Switching CPU from one thread to another within same or different process.
+309,What is a process control block (PCB)?,"Stores information about process state, registers, program counter, memory, and I/O."
+310,What are process states?,"New, Ready, Running, Waiting (Blocked), Terminated."
+311,What is a ready queue?,Holds processes in main memory that are ready to execute.
+312,What is a waiting queue?,Holds processes waiting for I/O or events.
+313,What is CPU scheduling?,Method OS uses to decide order of process execution to optimize performance.
+314,Name CPU scheduling algorithms.,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+315,What is FCFS scheduling?,First-Come-First-Serve schedules processes in order of arrival.
+316,What is SJF scheduling?,Shortest Job First schedules the process with the smallest execution time next.
+317,What is preemptive scheduling?,Allows running process to be interrupted by higher-priority process.
+318,What is non-preemptive scheduling?,Running process cannot be interrupted until it finishes or blocks.
+319,What is round-robin scheduling?,Assigns fixed time slices to processes cyclically.
+320,What is priority scheduling?,Executes process with highest priority first.
+321,What is starvation?,Low-priority processes never get CPU due to constant high-priority arrivals.
+322,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+323,What is multilevel queue scheduling?,"Divides processes into queues based on priority/type, each with its own scheduling."
+324,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior to ensure fairness and efficiency.
+325,What is a file system?,"Manages how data is stored, organized, and accessed on storage devices."
+326,What are file access methods?,"Sequential, direct (random), and indexed access."
+327,What is virtual file system (VFS)?,Abstraction layer allowing OS to support multiple file systems uniformly.
+328,What is fragmentation?,Inefficient use of memory or disk space: internal or external.
+329,What is compaction?,Combining free memory spaces into larger contiguous blocks to reduce external fragmentation.
+330,What is swapping?,Moving processes between main memory and disk to free memory.
+331,Difference between cache and virtual memory?,"Cache is small, fast memory storing frequently used data; virtual memory extends RAM using disk."
+332,What is a bootloader?,Program that loads OS into memory during system startup.
+333,What is a system call?,Interface for programs to request OS services.
+334,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+335,Difference between user mode and kernel mode?,User mode has restricted access; kernel mode has full hardware access.
+336,What is fork()?,Creates a new process by duplicating the calling process.
+337,What is exec()?,Replaces current process image with a new program.
+338,What is a zombie process?,Process completed execution but still occupies process table entry.
+339,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+340,What is init process?,First process started by kernel to initialize system.
+341,What is I/O scheduling?,Determines order of I/O operations to improve efficiency.
+342,Name I/O scheduling algorithms.,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+343,What is synchronous I/O?,Process waits until I/O operation completes.
+344,What is asynchronous I/O?,Process continues execution while I/O operation happens.
+345,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical task execution."
+346,Difference between hard and soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+347,What is a distributed OS?,Manages resources and processes across multiple machines as one system.
+348,What is a network OS (NOS)?,Provides network services like file sharing and communication.
+349,Difference between monolithic and microkernel?,"Monolithic: all services in kernel; microkernel: minimal services in kernel, others in user space."
+350,What is a hybrid kernel?,Combines microkernel modularity with monolithic performance.
+351,What is a loadable kernel module (LKM)?,Kernel component that can be dynamically loaded/unloaded.
+352,What is a daemon process?,Background process running without user interaction.
+353,What is bootstrapping?,Loading OS into memory from firmware.
+354,What is slab allocation?,Memory allocation technique caching frequently used objects.
+355,What is a spinlock?,Lock where process waits actively in loop until resource is free.
+356,What is a distributed file system?,Files stored across multiple machines accessible transparently.
+357,What is kernel panic?,Fatal OS error from which system cannot safely recover.
+358,What is memory-mapped I/O?,Maps device memory into process address space for direct access.
+359,What is a page table?,Maps virtual addresses to physical addresses.
+360,What is an inverted page table?,Single table mapping physical frames to virtual addresses to save memory.
+361,What is a TLB?,Translation Lookaside Buffer caches recent virtual-to-physical address mappings.
+362,What is segmentation fault?,Accessing unauthorized memory causing runtime error.
+363,What is demand segmentation?,Loading only required segments into memory.
+364,What is a superblock?,Stores metadata about file system layout and free space.
+365,What is journaling?,Logs changes before writing to disk to prevent corruption.
+366,What is FAT?,Simple File Allocation Table system.
+367,What is NTFS?,"File system with security, journaling, and large file support."
+368,What is an inode?,"Metadata structure storing permissions, ownership, and pointers to data blocks."
+369,What is RAID?,Combines multiple disks for redundancy or performance.
+370,What are RAID levels?,"RAID 0, 1, 5, 6, 10."
+371,What is DMA?,Direct Memory Access allows devices to read/write memory without CPU.
+372,What is a pipe?,Unidirectional communication channel between processes.
+373,What is a socket?,Endpoint for bidirectional network communication.
+374,What is IPC?,"Mechanisms for inter-process communication (shared memory, message passing)."
+375,What is shared memory in IPC?,Allows multiple processes to access the same memory region.
+376,What is a message queue?,IPC mechanism storing messages in a queue for processes.
+377,What is a semaphore in OS?,Synchronization tool using counters to control access.
+378,Difference between counting and binary semaphore?,Counting allows multiple accesses; binary allows single access.
+379,What is a mutex?,Mutual exclusion lock for one process/thread access at a time.
+380,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple processes without ownership.
+381,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+382,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+383,What is deadlock prevention?,Preventing at least one necessary condition for deadlock.
+384,What is deadlock avoidance?,Allocating resources to maintain system in safe state (Banker's Algorithm).
+385,What is deadlock detection?,Periodic checks for deadlocks with recovery mechanisms.
+386,What is deadlock recovery?,Resolving deadlocks by terminating processes or preempting resources.
+387,What is process synchronization?,Coordination of processes accessing shared resources for correct execution.
+388,What is a critical section?,Segment of code accessing shared resources that must execute exclusively.
+389,Methods to solve critical section problem?,"Disabling interrupts, mutexes, semaphores, monitors."
+390,What is Petersonýs solution?,Software algorithm for mutual exclusion between two processes.
+391,What is a spinlock?,Process waits actively in loop until resource is free.
+392,What is a kernel thread?,Thread managed by kernel with access to system resources.
+393,What is a user thread?,Thread managed in user space without kernel intervention.
+394,Advantages of multithreading?,"Faster execution, better CPU utilization, responsiveness, resource sharing."
+395,What is thread context switch?,Switching CPU from one thread to another within same or different process.
+396,What is process control block (PCB)?,"Stores information about process state, registers, program counter, memory, and I/O."
+397,What are process states?,"New, Ready, Running, Waiting (Blocked), Terminated."
+398,What is a ready queue?,Holds processes in main memory that are ready to execute.
+399,What is a waiting queue?,Holds processes waiting for I/O or events.
+400,What is CPU scheduling?,Method OS uses to decide order of process execution to optimize performance.
+401,Name CPU scheduling algorithms.,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+402,What is FCFS scheduling?,First-Come-First-Serve schedules processes in arrival order.
+403,What is SJF scheduling?,Shortest Job First schedules the process with the smallest execution time next.
+404,What is preemptive scheduling?,Allows running process to be interrupted by higher-priority process.
+405,What is non-preemptive scheduling?,Running process cannot be interrupted until it finishes or blocks.
+406,What is round-robin scheduling?,Assigns fixed time slices to processes cyclically for fairness.
+407,What is priority scheduling?,Executes process with highest priority first.
+408,What is starvation?,Low-priority processes never get CPU due to continuous high-priority arrivals.
+409,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+410,What is multilevel queue scheduling?,"Divides processes into queues based on priority/type, each with its own scheduling algorithm."
+411,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior to ensure fairness and efficiency.
+412,What is a file system?,"Manages how data is stored, organized, and accessed on storage devices."
+413,What are file access methods?,"Sequential, direct (random), and indexed access."
+414,What is virtual file system (VFS)?,Abstraction layer allowing OS to support multiple file systems uniformly.
+415,What is fragmentation?,Inefficient use of memory or disk space: internal or external fragmentation.
+416,What is compaction?,Combining free memory spaces into larger contiguous blocks to reduce external fragmentation.
+417,What is swapping?,Moving processes between main memory and disk to free memory.
+418,Difference between cache and virtual memory?,"Cache is small, fast memory storing frequently accessed data; virtual memory extends RAM using disk."
+419,What is a bootloader?,Program that loads OS into memory during system startup.
+420,What is a system call?,Interface for programs to request OS services.
+421,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+422,Difference between user mode and kernel mode?,User mode has restricted access; kernel mode has full access to hardware.
+423,What is fork()?,Creates a new process by duplicating the calling process.
+424,What is exec()?,Replaces current process image with a new program.
+425,What is a zombie process?,Process completed execution but still occupies a process table entry.
+426,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+427,What is init process?,First process started by kernel to initialize system.
+428,What is I/O scheduling?,Determines order of I/O operations to improve efficiency.
+429,Name I/O scheduling algorithms.,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+430,What is synchronous I/O?,Process waits until I/O operation completes.
+431,What is asynchronous I/O?,Process continues execution while I/O operation happens.
+432,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical task execution."
+433,Difference between hard and soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+434,What is a distributed OS?,Manages resources and processes across multiple machines as one system.
+435,What is a network OS (NOS)?,Provides network services like file sharing and communication.
+436,Difference between monolithic and microkernel?,"Monolithic: all services in kernel; microkernel: minimal services in kernel, others in user space."
+437,What is a hybrid kernel?,Combines microkernel modularity with monolithic performance.
+438,What is a loadable kernel module (LKM)?,Kernel component that can be dynamically loaded/unloaded.
+439,What is a daemon process?,Background process running without user interaction.
+440,What is bootstrapping?,Loading OS into memory from firmware.
+441,What is slab allocation?,Memory allocation technique caching frequently used objects.
+442,What is a spinlock?,Lock where process waits actively in a loop until resource is free.
+443,What is a distributed file system?,Files stored across multiple machines accessible transparently.
+444,What is kernel panic?,Fatal OS error from which system cannot safely recover.
+445,What is memory-mapped I/O?,Maps device memory into process address space for direct access.
+446,What is a page table?,Maps virtual addresses to physical addresses.
+447,What is an inverted page table?,Single table mapping physical frames to virtual addresses to save memory.
+448,What is a TLB?,Translation Lookaside Buffer caches recent virtual-to-physical address mappings.
+449,What is segmentation fault?,Accessing unauthorized memory causing runtime error.
+450,What is demand segmentation?,Loading only required segments into memory.
+451,What is a superblock?,Stores metadata about file system layout and free space.
+452,What is journaling?,Logs changes before writing to disk to prevent corruption.
+453,What is FAT?,Simple File Allocation Table file system.
+454,What is NTFS?,"File system with security, journaling, and large file support."
+455,What is an inode?,"Stores metadata like permissions, ownership, and pointers to data blocks."
+456,What is RAID?,Combines multiple disks for redundancy or performance.
+457,What are RAID levels?,"RAID 0, 1, 5, 6, 10."
+458,What is DMA?,Direct Memory Access allows devices to read/write memory without CPU.
+459,What is a pipe?,Unidirectional communication channel between processes.
+460,What is a socket?,Endpoint for bidirectional network communication.
+461,What is IPC?,"Mechanisms for inter-process communication (shared memory, message passing)."
+462,What is shared memory in IPC?,Allows multiple processes to access the same memory region.
+463,What is a message queue?,IPC mechanism storing messages in a queue for processes.
+464,What is a semaphore in OS?,Synchronization tool using counters to control access.
+465,Difference between counting and binary semaphore?,Counting allows multiple accesses; binary allows single access.
+466,What is a mutex?,Mutual exclusion lock for one process/thread access at a time.
+467,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple processes without ownership.
+468,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+469,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+470,What is deadlock prevention?,Preventing at least one necessary condition for deadlock.
+471,What is deadlock avoidance?,Allocating resources to maintain system in safe state (Banker's Algorithm).
+472,What is deadlock detection?,Periodic checks for deadlocks with recovery mechanisms.
+473,What is deadlock recovery?,Resolving deadlocks by terminating processes or preempting resources.
+474,What is process synchronization?,Coordination of processes accessing shared resources to ensure correct execution.
+475,What is a critical section?,Segment of code accessing shared resources that must execute exclusively.
+476,Methods to solve critical section problem?,"Disabling interrupts, mutexes, semaphores, monitors."
+477,What is Petersonýs solution?,Software algorithm for mutual exclusion between two processes.
+478,What is a spinlock?,Process waits actively in loop until resource is free.
+479,What is a kernel thread?,Thread managed by kernel with access to system resources.
+480,What is a user thread?,Thread managed in user space without kernel intervention.
+481,Advantages of multithreading?,"Faster execution, better CPU utilization, responsiveness, resource sharing."
+482,What is thread context switch?,Switching CPU from one thread to another within same or different process.
+483,What is process control block (PCB)?,"Stores information about process state, registers, program counter, memory, and I/O."
+484,What are process states?,"New, Ready, Running, Waiting (Blocked), Terminated."
+485,What is a ready queue?,Holds processes in main memory that are ready to execute.
+486,What is a waiting queue?,Holds processes waiting for I/O or events.
+487,What is CPU scheduling?,Method OS uses to decide order of process execution to optimize performance.
+488,Name CPU scheduling algorithms.,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+489,What is FCFS scheduling?,First-Come-First-Serve schedules processes in order of arrival.
+490,What is SJF scheduling?,Shortest Job First schedules the process with the smallest execution time next.
+491,What is preemptive scheduling?,Allows running process to be interrupted by higher-priority process.
+492,What is non-preemptive scheduling?,Running process cannot be interrupted until it finishes or blocks.
+493,What is round-robin scheduling?,Assigns fixed time slices to processes cyclically for fairness.
+494,What is priority scheduling?,Executes process with highest priority first.
+495,What is starvation?,Low-priority processes never get CPU due to continuous high-priority arrivals.
+496,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+497,What is multilevel queue scheduling?,"Divides processes into queues based on priority/type, each with its own scheduling algorithm."
+498,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior to ensure fairness and efficiency.
+499,What is a file system?,"Manages how data is stored, organized, and accessed on storage devices."
+500,What are file access methods?,"Sequential, direct (random), and indexed access."
+501,What is virtual file system (VFS)?,Abstraction layer allowing OS to support multiple file systems uniformly.
+502,What is fragmentation?,Inefficient use of memory or disk space: internal or external fragmentation.
+503,What is internal fragmentation?,Wasted memory inside allocated blocks due to fixed allocation size.
+504,What is external fragmentation?,Free memory is divided into small non-contiguous blocks.
+505,What is compaction?,Combining free memory spaces into larger contiguous blocks to reduce fragmentation.
+506,What is swapping?,Moving processes between main memory and disk to free memory.
+507,Difference between cache and virtual memory?,"Cache is small, fast memory storing frequently accessed data; virtual memory extends RAM using disk."
+508,What is bootloader?,Program that loads the OS into memory during startup.
+509,What is a system call?,Interface for programs to request OS services.
+510,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+511,Difference between user mode and kernel mode?,User mode has restricted access; kernel mode has full hardware access.
+512,What is fork()?,Creates a new process by duplicating the calling process.
+513,What is exec()?,Replaces current process image with a new program.
+514,What is a zombie process?,Process that has completed execution but still occupies a process table entry.
+515,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+516,What is init process?,First process started by kernel to initialize the system.
+517,What is I/O scheduling?,Determines order of I/O operations to improve efficiency.
+518,Name I/O scheduling algorithms.,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+519,What is synchronous I/O?,Process waits until I/O operation completes.
+520,What is asynchronous I/O?,Process continues execution while I/O operation happens.
+521,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical task execution."
+522,Difference between hard and soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+523,What is a distributed OS?,Manages resources and processes across multiple machines as one system.
+524,What is a network OS (NOS)?,Provides network services like file sharing and communication.
+525,Difference between monolithic and microkernel?,"Monolithic: all services in kernel; microkernel: minimal services in kernel, others in user space."
+526,What is a hybrid kernel?,Combines microkernel modularity with monolithic performance.
+527,What is a loadable kernel module (LKM)?,Kernel component that can be dynamically loaded/unloaded.
+528,What is a daemon process?,Background process running without user interaction.
+529,What is bootstrapping?,Loading OS into memory from firmware.
+530,What is slab allocation?,Memory allocation technique caching frequently used objects.
+531,What is a spinlock?,Lock where process waits actively in a loop until resource is free.
+532,What is a distributed file system?,Files stored across multiple machines accessible transparently.
+533,What is kernel panic?,Fatal OS error from which the system cannot safely recover.
+534,What is memory-mapped I/O?,Maps device memory into process address space for direct access.
+535,What is a page table?,Maps virtual addresses to physical addresses.
+536,What is an inverted page table?,Single table mapping physical frames to virtual addresses to save memory.
+537,What is a TLB?,Translation Lookaside Buffer caches recent virtual-to-physical address mappings.
+538,What is segmentation fault?,Accessing unauthorized memory causing runtime error.
+539,What is demand segmentation?,Loading only required segments into memory.
+540,What is a superblock?,Stores metadata about file system layout and free space.
+541,What is journaling?,Logs changes before writing to disk to prevent corruption.
+542,What is FAT?,Simple File Allocation Table file system.
+543,What is NTFS?,"File system with security, journaling, and large file support."
+544,What is an inode?,"Stores metadata like permissions, ownership, and pointers to data blocks."
+545,What is RAID?,Combines multiple disks for redundancy or performance.
+546,What are RAID levels?,"RAID 0, 1, 5, 6, 10."
+547,What is DMA?,Direct Memory Access allows devices to read/write memory without CPU.
+548,What is a pipe?,Unidirectional communication channel between processes.
+549,What is a socket?,Endpoint for bidirectional network communication.
+550,What is IPC?,"Mechanisms for inter-process communication (shared memory, message passing)."
+551,What is shared memory in IPC?,Allows multiple processes to access the same memory region.
+552,What is a message queue?,IPC mechanism storing messages in a queue for processes.
+553,What is a semaphore in OS?,Synchronization tool using counters to control access.
+554,Difference between counting and binary semaphore?,Counting allows multiple accesses; binary allows single access.
+555,What is a mutex?,Mutual exclusion lock for one process/thread access at a time.
+556,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple processes without ownership.
+557,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+558,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+559,What is deadlock prevention?,Preventing at least one necessary condition for deadlock.
+560,What is deadlock avoidance?,Allocating resources to maintain system in safe state (Banker's Algorithm).
+561,What is deadlock detection?,Periodic checks for deadlocks with recovery mechanisms.
+562,What is deadlock recovery?,Resolving deadlocks by terminating processes or preempting resources.
+563,What is process synchronization?,Coordination of processes accessing shared resources to ensure correct execution.
+564,What is a critical section?,Segment of code accessing shared resources that must execute exclusively.
+565,Methods to solve critical section problem?,"Disabling interrupts, mutexes, semaphores, monitors."
+566,What is Petersonýs solution?,Software algorithm for mutual exclusion between two processes.
+567,What is a spinlock?,Process waits actively in loop until resource is free.
+568,What is a kernel thread?,Thread managed by kernel with access to system resources.
+569,What is a user thread?,Thread managed in user space without kernel intervention.
+570,Advantages of multithreading?,"Faster execution, better CPU utilization, responsiveness, resource sharing."
+571,What is thread context switch?,Switching CPU from one thread to another within same or different process.
+572,What is process control block (PCB)?,"Stores information about process state, registers, program counter, memory, and I/O."
+573,What are process states?,"New, Ready, Running, Waiting (Blocked), Terminated."
+574,What is a ready queue?,Holds processes in main memory that are ready to execute.
+575,What is a waiting queue?,Holds processes waiting for I/O or events.
+576,What is CPU scheduling?,Method OS uses to decide order of process execution to optimize performance.
+577,Name CPU scheduling algorithms.,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+578,What is FCFS scheduling?,First-Come-First-Serve schedules processes in order of arrival.
+579,What is SJF scheduling?,Shortest Job First schedules the process with the smallest execution time next.
+580,What is preemptive scheduling?,Allows running process to be interrupted by higher-priority process.
+581,What is non-preemptive scheduling?,Running process cannot be interrupted until it finishes or blocks.
+582,What is round-robin scheduling?,Assigns fixed time slices to processes cyclically for fairness.
+583,What is priority scheduling?,Executes process with highest priority first.
+584,What is starvation?,Low-priority processes never get CPU due to continuous high-priority arrivals.
+585,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+586,What is multilevel queue scheduling?,"Divides processes into queues based on priority/type, each with its own scheduling algorithm."
+587,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior to ensure fairness and efficiency.
+588,What is a file system?,"Manages how data is stored, organized, and accessed on storage devices."
+589,What are file access methods?,"Sequential, direct (random), and indexed access."
+590,What is virtual file system (VFS)?,Abstraction layer allowing OS to support multiple file systems uniformly.
+591,What is fragmentation?,Inefficient use of memory or disk space: internal or external fragmentation.
+592,What is compaction?,Combining free memory spaces into larger contiguous blocks to reduce fragmentation.
+593,What is swapping?,Moving processes between main memory and disk to free memory.
+594,Difference between cache and virtual memory?,"Cache is small, fast memory storing frequently accessed data; virtual memory extends RAM using disk."
+595,What is bootloader?,Program that loads OS into memory during startup.
+596,What is a system call?,Interface for programs to request OS services.
+597,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+598,Difference between user mode and kernel mode?,User mode has restricted access; kernel mode has full hardware access.
+599,What is fork()?,Creates a new process by duplicating the calling process.
+600,What is exec()?,Replaces current process image with a new program.
+601,What is a zombie process?,Process completed execution but still occupies a process table entry.
+602,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+603,What is init process?,First process started by kernel to initialize the system.
+604,What is I/O scheduling?,Determines order of I/O operations to improve efficiency.
+605,Name I/O scheduling algorithms.,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+606,What is synchronous I/O?,Process waits until I/O operation completes.
+607,What is asynchronous I/O?,Process continues execution while I/O operation happens.
+608,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical task execution."
+609,Difference between hard and soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+610,What is a distributed OS?,Manages resources and processes across multiple machines as one system.
+611,What is a network OS (NOS)?,Provides network services like file sharing and communication.
+612,Difference between monolithic and microkernel?,"Monolithic: all services in kernel; microkernel: minimal services in kernel, others in user space."
+613,What is a hybrid kernel?,Combines microkernel modularity with monolithic performance.
+614,What is a loadable kernel module (LKM)?,Kernel component that can be dynamically loaded/unloaded.
+615,What is a daemon process?,Background process running without user interaction.
+616,What is bootstrapping?,Loading OS into memory from firmware.
+617,What is slab allocation?,Memory allocation technique caching frequently used objects.
+618,What is a spinlock?,Lock where process waits actively in a loop until resource is free.
+619,What is a distributed file system?,Files stored across multiple machines accessible transparently.
+620,What is kernel panic?,Fatal OS error from which system cannot safely recover.
+621,What is memory-mapped I/O?,Maps device memory into process address space for direct access.
+622,What is a page table?,Maps virtual addresses to physical addresses.
+623,What is an inverted page table?,Single table mapping physical frames to virtual addresses to save memory.
+624,What is a TLB?,Translation Lookaside Buffer caches recent virtual-to-physical address mappings.
+625,What is segmentation fault?,Accessing unauthorized memory causing runtime error.
+626,What is demand segmentation?,Loading only required segments into memory.
+627,What is a superblock?,Stores metadata about file system layout and free space.
+628,What is journaling?,Logs changes before writing to disk to prevent corruption.
+629,What is FAT?,Simple File Allocation Table file system.
+630,What is NTFS?,"File system with security, journaling, and large file support."
+631,What is an inode?,"Stores metadata like permissions, ownership, and pointers to data blocks."
+632,What is RAID?,Combines multiple disks for redundancy or performance.
+633,What are RAID levels?,"RAID 0, 1, 5, 6, 10."
+634,What is DMA?,Direct Memory Access allows devices to read/write memory without CPU.
+635,What is a pipe?,Unidirectional communication channel between processes.
+636,What is a socket?,Endpoint for bidirectional network communication.
+637,What is IPC?,"Mechanisms for inter-process communication (shared memory, message passing)."
+638,What is shared memory in IPC?,Allows multiple processes to access the same memory region.
+639,What is a message queue?,IPC mechanism storing messages in a queue for processes.
+640,What is a semaphore in OS?,Synchronization tool using counters to control access.
+641,Difference between counting and binary semaphore?,Counting allows multiple accesses; binary allows single access.
+642,What is a mutex?,Mutual exclusion lock for one process/thread access at a time.
+643,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple processes without ownership.
+644,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+645,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+646,What is deadlock prevention?,Preventing at least one necessary condition for deadlock.
+647,What is deadlock avoidance?,Allocating resources to maintain system in safe state (Banker's Algorithm).
+648,What is deadlock detection?,Periodic checks for deadlocks with recovery mechanisms.
+649,What is deadlock recovery?,Resolving deadlocks by terminating processes or preempting resources.
+650,What is process synchronization?,Coordination of processes accessing shared resources to ensure correct execution.
+651,What is a critical section?,Segment of code accessing shared resources that must execute exclusively.
+652,Methods to solve critical section problem?,"Disabling interrupts, mutexes, semaphores, monitors."
+653,What is Petersonýs solution?,Software algorithm for mutual exclusion between two processes.
+654,What is a spinlock?,Process waits actively in loop until resource is free.
+655,What is a kernel thread?,Thread managed by kernel with access to system resources.
+656,What is a user thread?,Thread managed in user space without kernel intervention.
+657,Advantages of multithreading?,"Faster execution, better CPU utilization, responsiveness, resource sharing."
+658,What is thread context switch?,Switching CPU from one thread to another within same or different process.
+659,What is process control block (PCB)?,"Stores information about process state, registers, program counter, memory, and I/O."
+660,What are process states?,"New, Ready, Running, Waiting (Blocked), Terminated."
+661,What is a ready queue?,Holds processes in main memory that are ready to execute.
+662,What is a waiting queue?,Holds processes waiting for I/O or events.
+663,What is CPU scheduling?,Method OS uses to decide order of process execution to optimize performance.
+664,Name CPU scheduling algorithms.,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+665,What is FCFS scheduling?,First-Come-First-Serve schedules processes in order of arrival.
+666,What is SJF scheduling?,Shortest Job First schedules the process with the smallest execution time next.
+667,What is preemptive scheduling?,Allows running process to be interrupted by higher-priority process.
+668,What is non-preemptive scheduling?,Running process cannot be interrupted until it finishes or blocks.
+669,What is round-robin scheduling?,Assigns fixed time slices to processes cyclically for fairness.
+670,What is priority scheduling?,Executes process with highest priority first.
+671,What is starvation?,Low-priority processes never get CPU due to continuous high-priority arrivals.
+672,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+673,What is multilevel queue scheduling?,"Divides processes into queues based on priority/type, each with its own scheduling algorithm."
+674,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior to ensure fairness and efficiency.
+675,What is a file system?,"Manages how data is stored, organized, and accessed on storage devices."
+676,What are file access methods?,"Sequential, direct (random), and indexed access."
+677,What is virtual file system (VFS)?,Abstraction layer allowing OS to support multiple file systems uniformly.
+678,What is fragmentation?,Inefficient use of memory or disk space: internal or external fragmentation.
+679,What is internal fragmentation?,Wasted memory inside allocated blocks due to fixed allocation size.
+680,What is external fragmentation?,Free memory is divided into small non-contiguous blocks.
+681,What is compaction?,Combining free memory spaces into larger contiguous blocks to reduce fragmentation.
+682,What is swapping?,Moving processes between main memory and disk to free memory.
+683,Difference between cache and virtual memory?,"Cache is small, fast memory storing frequently accessed data; virtual memory extends RAM using disk."
+684,What is bootloader?,Program that loads OS into memory during startup.
+685,What is a system call?,Interface for programs to request OS services.
+686,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+687,Difference between user mode and kernel mode?,User mode has restricted access; kernel mode has full hardware access.
+688,What is fork()?,Creates a new process by duplicating the calling process.
+689,What is exec()?,Replaces current process image with a new program.
+690,What is a zombie process?,Process completed execution but still occupies a process table entry.
+691,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+692,What is init process?,First process started by kernel to initialize the system.
+693,What is I/O scheduling?,Determines order of I/O operations to improve efficiency.
+694,Name I/O scheduling algorithms.,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+695,What is synchronous I/O?,Process waits until I/O operation completes.
+696,What is asynchronous I/O?,Process continues execution while I/O operation happens.
+697,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical task execution."
+698,Difference between hard and soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+699,What is a distributed OS?,Manages resources and processes across multiple machines as one system.
+700,What is a network OS (NOS)?,Provides network services like file sharing and communication.
+701,Difference between monolithic and microkernel?,"Monolithic: all services in kernel; microkernel: minimal services in kernel, others in user space."
+702,What is a hybrid kernel?,Combines microkernel modularity with monolithic performance.
+703,What is a loadable kernel module (LKM)?,Kernel component that can be dynamically loaded/unloaded.
+704,What is a daemon process?,Background process running without user interaction.
+705,What is bootstrapping?,Loading OS into memory from firmware.
+706,What is slab allocation?,Memory allocation technique caching frequently used objects.
+707,What is a spinlock?,Lock where process waits actively in a loop until resource is free.
+708,What is a distributed file system?,Files stored across multiple machines accessible transparently.
+709,What is kernel panic?,Fatal OS error from which system cannot safely recover.
+710,What is memory-mapped I/O?,Maps device memory into process address space for direct access.
+711,What is a page table?,Maps virtual addresses to physical addresses.
+712,What is an inverted page table?,Single table mapping physical frames to virtual addresses to save memory.
+713,What is a TLB?,Translation Lookaside Buffer caches recent virtual-to-physical address mappings.
+714,What is segmentation fault?,Accessing unauthorized memory causing runtime error.
+715,What is demand segmentation?,Loading only required segments into memory.
+716,What is a superblock?,Stores metadata about file system layout and free space.
+717,What is journaling?,Logs changes before writing to disk to prevent corruption.
+718,What is FAT?,Simple File Allocation Table file system.
+719,What is NTFS?,"File system with security, journaling, and large file support."
+720,What is an inode?,"Stores metadata like permissions, ownership, and pointers to data blocks."
+721,What is RAID?,Combines multiple disks for redundancy or performance.
+722,What are RAID levels?,"RAID 0, 1, 5, 6, 10."
+723,What is DMA?,Direct Memory Access allows devices to read/write memory without CPU.
+724,What is a pipe?,Unidirectional communication channel between processes.
+725,What is a socket?,Endpoint for bidirectional network communication.
+726,What is IPC?,"Mechanisms for inter-process communication (shared memory, message passing)."
+727,What is shared memory in IPC?,Allows multiple processes to access the same memory region.
+728,What is a message queue?,IPC mechanism storing messages in a queue for processes.
+729,What is a semaphore in OS?,Synchronization tool using counters to control access.
+730,Difference between counting and binary semaphore?,Counting allows multiple accesses; binary allows single access.
+731,What is a mutex?,Mutual exclusion lock for one process/thread access at a time.
+732,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple processes without ownership.
+733,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+734,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+735,What is deadlock prevention?,Preventing at least one necessary condition for deadlock.
+736,What is deadlock avoidance?,Allocating resources to maintain system in safe state (Banker's Algorithm).
+737,What is deadlock detection?,Periodic checks for deadlocks with recovery mechanisms.
+738,What is deadlock recovery?,Resolving deadlocks by terminating processes or preempting resources.
+739,What is process synchronization?,Coordination of processes accessing shared resources to ensure correct execution.
+740,What is a critical section?,Segment of code accessing shared resources that must execute exclusively.
+741,Methods to solve critical section problem?,"Disabling interrupts, mutexes, semaphores, monitors."
+742,What is Petersonýs solution?,Software algorithm for mutual exclusion between two processes.
+743,What is a spinlock?,Process waits actively in loop until resource is free.
+744,What is a kernel thread?,Thread managed by kernel with access to system resources.
+745,What is a user thread?,Thread managed in user space without kernel intervention.
+746,Advantages of multithreading?,"Faster execution, better CPU utilization, responsiveness, resource sharing."
+747,What is thread context switch?,Switching CPU from one thread to another within same or different process.
+748,What is process control block (PCB)?,"Stores information about process state, registers, program counter, memory, and I/O."
+749,What are process states?,"New, Ready, Running, Waiting (Blocked), Terminated."
+750,What is a ready queue?,Holds processes in main memory that are ready to execute.
+751,What is a waiting queue?,Holds processes waiting for I/O or events.
+752,What is CPU scheduling?,Method OS uses to decide order of process execution to optimize performance.
+753,Name CPU scheduling algorithms.,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+754,What is FCFS scheduling?,First-Come-First-Serve schedules processes in order of arrival.
+755,What is SJF scheduling?,Shortest Job First schedules the process with the smallest execution time next.
+756,What is preemptive scheduling?,Allows running process to be interrupted by higher-priority process.
+757,What is non-preemptive scheduling?,Running process cannot be interrupted until it finishes or blocks.
+758,What is round-robin scheduling?,Assigns fixed time slices to processes cyclically for fairness.
+759,What is priority scheduling?,Executes process with highest priority first.
+760,What is starvation?,Low-priority processes never get CPU due to continuous high-priority arrivals.
+761,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+762,What is multilevel queue scheduling?,"Divides processes into queues based on priority/type, each with its own scheduling algorithm."
+763,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior to ensure fairness and efficiency.
+764,What is a file system?,"Manages how data is stored, organized, and accessed on storage devices."
+765,What are file access methods?,"Sequential, direct (random), and indexed access."
+766,What is virtual file system (VFS)?,Abstraction layer allowing OS to support multiple file systems uniformly.
+767,What is fragmentation?,Inefficient use of memory or disk space: internal or external fragmentation.
+768,What is internal fragmentation?,Wasted memory inside allocated blocks due to fixed allocation size.
+769,What is external fragmentation?,Free memory is divided into small non-contiguous blocks.
+770,What is compaction?,Combining free memory spaces into larger contiguous blocks to reduce fragmentation.
+771,What is swapping?,Moving processes between main memory and disk to free memory.
+772,Difference between cache and virtual memory?,"Cache is small, fast memory storing frequently accessed data; virtual memory extends RAM using disk."
+773,What is bootloader?,Program that loads OS into memory during startup.
+774,What is a system call?,Interface for programs to request OS services.
+775,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+776,Difference between user mode and kernel mode?,User mode has restricted access; kernel mode has full hardware access.
+777,What is fork()?,Creates a new process by duplicating the calling process.
+778,What is exec()?,Replaces current process image with a new program.
+779,What is a zombie process?,Process completed execution but still occupies a process table entry.
+780,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+781,What is init process?,First process started by kernel to initialize the system.
+782,What is I/O scheduling?,Determines order of I/O operations to improve efficiency.
+783,Name I/O scheduling algorithms.,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+784,What is synchronous I/O?,Process waits until I/O operation completes.
+785,What is asynchronous I/O?,Process continues execution while I/O operation happens.
+786,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical task execution."
+787,Difference between hard and soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+788,What is a distributed OS?,Manages resources and processes across multiple machines as one system.
+789,What is a network OS (NOS)?,Provides network services like file sharing and communication.
+790,What is a monolithic kernel?,Kernel where all OS services run in a single address space.
+791,What is a microkernel?,Minimal kernel providing only essential services; others run in user space.
+792,What is context switching?,Saving the state of a process/thread and loading the state of another.
+793,What is preemptive multitasking?,OS can interrupt running processes to allocate CPU to others.
+794,What is non-preemptive multitasking?,Processes run until completion or voluntarily yield CPU.
+795,What is thrashing?,Excessive paging activity reducing system performance.
+796,What is a page fault?,Occurs when a program accesses a page not currently in memory.
+797,What is demand paging?,Loading pages into memory only when they are needed.
+798,What is a page replacement algorithm?,Determines which memory pages to replace when new pages are loaded.
+799,Examples of page replacement algorithms?,"FIFO, LRU, Optimal, Clock."
+800,What is the working set model?,Set of pages a process is currently using to minimize page faults.
+801,What is FIFO page replacement?,Replaces the oldest page in memory first.
+802,What is LRU page replacement?,Replaces the page that has not been used for the longest time.
+803,What is Optimal page replacement?,Replaces the page that will not be used for the longest future period.
+804,What is the Clock page replacement algorithm?,Uses a circular list of pages with a reference bit to approximate LRU.
+805,What is the working set model?,Set of pages a process is currently using to minimize page faults.
+806,What is segmentation in memory management?,Dividing memory into variable-sized segments based on logical divisions of a program.
+807,Difference between paging and segmentation?,Paging divides memory into fixed-size blocks; segmentation uses logical divisions of variable size.
+808,What is virtual memory?,Memory management technique that gives an illusion of a larger main memory by using disk storage.
+809,Advantages of virtual memory?,"Allows large processes, efficient memory utilization, isolation, and multitasking."
+810,What is demand paging?,Loading pages into memory only when they are needed.
+811,What is a page fault?,Occurs when a process accesses a page not currently in main memory.
+812,What is thrashing?,Excessive paging activity reducing system performance.
+813,What is a semaphore?,Synchronization tool using counters to control access to shared resources.
+814,Types of semaphores?,Binary (mutex) and counting semaphore.
+815,What is a mutex?,Mutual exclusion lock for one thread/process at a time.
+816,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple accesses without ownership.
+817,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+818,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+819,Deadlock prevention vs. avoidance?,Prevention: disallow one of the necessary conditions. Avoidance: allocate resources safely.
+820,What is a process control block (PCB)?,"Stores process information: state, registers, program counter, memory, I/O."
+821,What are process states?,"New, Ready, Running, Waiting, Terminated."
+822,What is a ready queue?,Queue of processes ready to execute.
+823,What is a waiting queue?,Queue of processes waiting for I/O or events.
+824,What is CPU scheduling?,Deciding which process gets CPU next to optimize performance.
+825,CPU scheduling algorithms?,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+826,What is FCFS scheduling?,Processes are scheduled in the order of arrival.
+827,What is SJF scheduling?,Processes with the shortest burst time are scheduled first.
+828,Preemptive vs. non-preemptive scheduling?,Preemptive allows interruption; non-preemptive does not.
+829,What is Round Robin scheduling?,Each process gets a fixed time slice cyclically.
+830,What is Priority scheduling?,Processes with higher priority execute first.
+831,What is starvation?,Low-priority processes never get CPU due to continuous high-priority arrivals.
+832,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+833,What is multilevel queue scheduling?,"Multiple queues based on priority/type, each with its own algorithm."
+834,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior to ensure fairness.
+835,What is a file system?,"Manages storage, organization, and access to data on storage devices."
+836,File access methods?,"Sequential, direct (random), indexed."
+837,What is virtual file system (VFS)?,Abstraction layer for supporting multiple file systems uniformly.
+838,What is internal fragmentation?,Wasted memory inside allocated fixed-size blocks.
+839,What is external fragmentation?,Free memory divided into small non-contiguous blocks.
+840,What is compaction?,Combining free memory into larger contiguous blocks.
+841,What is swapping?,Moving processes between memory and disk to free memory.
+842,What is bootloader?,Program that loads the OS into memory during startup.
+843,What is a system call?,Interface for programs to request OS services.
+844,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+845,Difference between user mode and kernel mode?,User mode: restricted access; kernel mode: full access to hardware.
+846,What is fork()?,Creates a new process by duplicating the calling process.
+847,What is exec()?,Replaces current process image with a new program.
+848,What is a zombie process?,Process completed execution but still occupies a process table entry.
+849,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+850,What is init process?,First process started by kernel to initialize the system.
+851,What is I/O scheduling?,Determines order of I/O operations for efficiency.
+852,I/O scheduling algorithms?,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+853,What is synchronous I/O?,Process waits until I/O operation completes.
+854,What is asynchronous I/O?,Process continues execution while I/O occurs.
+855,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical task execution."
+856,Hard vs. soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+857,What is a distributed OS?,Manages resources across multiple machines as one system.
+858,What is a network OS (NOS)?,Provides network services like file sharing and communication.
+859,What is a monolithic kernel?,Kernel with all OS services in one address space.
+860,What is a microkernel?,Minimal kernel providing essential services; others run in user space.
+861,What is context switching?,Saving the state of one process/thread and loading another.
+862,Preemptive multitasking?,OS interrupts running processes to allocate CPU to others.
+863,Non-preemptive multitasking?,Processes run until completion or yield CPU voluntarily.
+864,What is thrashing?,Excessive paging activity reducing system performance.
+865,What is a page fault?,Occurs when a process accesses a page not in main memory.
+866,What is demand paging?,Loading pages into memory only when they are needed.
+867,Page replacement algorithms?,"FIFO, LRU, Optimal, Clock."
+868,What is FIFO page replacement?,Replaces the oldest page in memory first.
+869,What is LRU page replacement?,Replaces the page least recently used.
+870,What is Optimal page replacement?,Replaces the page that will not be used for the longest time.
+871,What is the Clock page replacement algorithm?,Circular list of pages with reference bit to approximate LRU.
+872,What is the working set model?,Set of pages a process is currently using to minimize page faults.
+873,What is segmentation in memory management?,Dividing memory into variable-sized logical segments.
+874,Difference between paging and segmentation?,Paging: fixed-size blocks; Segmentation: variable-size logical divisions.
+875,What is virtual memory?,Provides illusion of larger memory using disk storage.
+876,Advantages of virtual memory?,"Allows large processes, efficient memory use, multitasking, isolation."
+877,What is a semaphore?,Synchronization tool using counters to control access.
+878,Types of semaphores?,Binary (mutex) and counting.
+879,What is a mutex?,Mutual exclusion lock for one thread/process at a time.
+880,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple accesses without ownership.
+881,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+882,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+883,Deadlock prevention vs. avoidance?,Prevention: disallow one of the conditions. Avoidance: allocate resources safely.
+884,What is a process control block (PCB)?,"Stores process info: state, registers, PC, memory, I/O."
+885,What are process states?,"New, Ready, Running, Waiting, Terminated."
+886,What is a ready queue?,Queue of processes ready to execute.
+887,What is a waiting queue?,Queue of processes waiting for I/O or events.
+888,What is CPU scheduling?,Deciding which process gets
+889,CPU scheduling algorithms?,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+890,What is FCFS scheduling?,Processes are scheduled in order of arrival.
+891,What is SJF scheduling?,Processes with the shortest burst time are scheduled first.
+892,Preemptive vs. non-preemptive scheduling?,Preemptive allows interruption; non-preemptive does not.
+893,What is Round Robin scheduling?,Each process gets a fixed time slice cyclically.
+894,What is Priority scheduling?,Processes with higher priority execute first.
+895,What is starvation?,Low-priority processes never get CPU due to continuous high-priority arrivals.
+896,What is aging in CPU scheduling?,Gradually increases priority of waiting processes to prevent starvation.
+897,What is multilevel queue scheduling?,"Multiple queues based on priority/type, each with its own algorithm."
+898,What is multilevel feedback queue scheduling?,Processes can move between queues based on behavior.
+899,What is a file system?,"Manages storage, organization, and access to data."
+900,File access methods?,"Sequential, direct (random), indexed."
+901,What is virtual file system (VFS)?,Abstraction layer allowing OS to support multiple file systems uniformly.
+902,What is internal fragmentation?,Wasted memory inside allocated fixed-size blocks.
+903,What is external fragmentation?,Free memory divided into small non-contiguous blocks.
+904,What is compaction?,Combining free memory into larger contiguous blocks.
+905,What is swapping?,Moving processes between memory and disk to free memory.
+906,What is bootloader?,Program that loads OS into memory during startup.
+907,What is a system call?,Interface for programs to request OS services.
+908,Examples of system calls?,"open(), read(), write(), fork(), exec(), wait(), exit()."
+909,Difference between user mode and kernel mode?,User mode: restricted access; kernel mode: full access to hardware.
+910,What is fork()?,Creates a new process by duplicating the calling process.
+911,What is exec()?,Replaces current process image with a new program.
+912,What is a zombie process?,Process completed execution but still occupies a process table entry.
+913,What is an orphan process?,Process whose parent has terminated; adopted by init process.
+914,What is init process?,First process started by kernel to initialize the system.
+915,What is I/O scheduling?,Determines order of I/O operations for efficiency.
+916,I/O scheduling algorithms?,"FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK."
+917,What is synchronous I/O?,Process waits until I/O operation completes.
+918,What is asynchronous I/O?,Process continues execution while I/O occurs.
+919,What is a real-time OS (RTOS)?,"OS designed for predictable, time-critical task execution."
+920,Hard vs. soft RTOS?,Hard guarantees deadlines; soft is best-effort timing.
+921,What is a distributed OS?,Manages resources across multiple machines as one system.
+922,What is a network OS (NOS)?,Provides network services like file sharing and communication.
+923,What is a monolithic kernel?,Kernel with all OS services in one address space.
+924,What is a microkernel?,Minimal kernel providing essential services; others run in user space.
+925,What is a hybrid kernel?,Combines microkernel modularity with monolithic performance.
+926,What is a loadable kernel module (LKM)?,Kernel component that can be dynamically loaded/unloaded.
+927,What is a daemon process?,Background process running without user interaction.
+928,What is bootstrapping?,Loading OS into memory from firmware.
+929,What is slab allocation?,Memory allocation technique caching frequently used objects.
+930,What is a spinlock?,Lock where process waits actively in a loop until resource is free.
+931,What is a distributed file system?,Files stored across multiple machines accessible transparently.
+932,What is kernel panic?,Fatal OS error from which system cannot safely recover.
+933,What is memory-mapped I/O?,Maps device memory into process address space for direct access.
+934,What is a page table?,Maps virtual addresses to physical addresses.
+935,What is an inverted page table?,Single table mapping physical frames to virtual addresses to save memory.
+936,What is a TLB?,Translation Lookaside Buffer caches recent virtual-to-physical address mappings.
+937,What is segmentation fault?,Accessing unauthorized memory causing runtime error.
+938,What is demand segmentation?,Loading only required segments into memory.
+939,What is a superblock?,Stores metadata about file system layout and free space.
+940,What is journaling?,Logs changes before writing to disk to prevent corruption.
+941,What is FAT?,Simple File Allocation Table file system.
+942,What is NTFS?,"File system with security, journaling, and large file support."
+943,What is an inode?,"Stores metadata like permissions, ownership, and pointers to data blocks."
+944,What is RAID?,Combines multiple disks for redundancy or performance.
+945,What are RAID levels?,"RAID 0, 1, 5, 6, 10."
+946,What is DMA?,Direct Memory Access allows devices to read/write memory without CPU.
+947,What is a pipe?,Unidirectional communication channel between processes.
+948,What is a socket?,Endpoint for bidirectional network communication.
+949,What is IPC?,"Mechanisms for inter-process communication (shared memory, message passing)."
+950,What is shared memory in IPC?,Allows multiple processes to access the same memory region.
+951,What is a message queue?,IPC mechanism storing messages in a queue for processes.
+952,What is a semaphore in OS?,Synchronization tool using counters to control access.
+953,Types of semaphores?,Binary (mutex) and counting.
+954,What is a mutex?,Mutual exclusion lock for one thread/process at a time.
+955,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple accesses without ownership.
+956,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+957,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+958,Deadlock prevention vs. avoidance?,Prevention: disallow one condition; avoidance: allocate resources safely.
+959,What is process synchronization?,Coordination of processes accessing shared resources to ensure correct execution.
+960,What is a critical section?,Segment of code accessing shared resources that must execute exclusively.
+961,Methods to solve critical section problem?,"Disabling interrupts, mutexes, semaphores, monitors."
+962,What is Petersonýs solution?,Software algorithm for mutual exclusion between two processes.
+963,What is a kernel thread?,Thread managed by kernel with access to system resources.
+964,What is a user thread?,Thread managed in user space without kernel intervention.
+965,Advantages of multithreading?,"Faster execution, better CPU utilization, responsiveness, resource sharing."
+966,What is thread context switch?,Switching CPU from one thread to another within same or different process.
+967,What is context switching?,Saving the state of one process/thread and loading another.
+968,Preemptive multitasking?,OS interrupts running processes to allocate CPU to others.
+969,Non-preemptive multitasking?,Processes run until completion or yield CPU voluntarily.
+970,What is thrashing?,Excessive paging activity reducing system performance.
+971,What is a page fault?,Occurs when a process accesses a page not in main memory.
+972,What is demand paging?,Loading pages into memory only when needed.
+973,Page replacement algorithms?,"FIFO, LRU, Optimal, Clock."
+974,What is FIFO page replacement?,Replaces the oldest page in memory first.
+975,What is LRU page replacement?,Replaces the least recently used page.
+976,What is Optimal page replacement?,Replaces the page that will not be used for the longest time.
+977,What is the Clock page replacement algorithm?,Circular list of pages with reference bit to approximate LRU.
+978,What is the working set model?,Set of pages a process is currently using to minimize page faults.
+979,What is segmentation in memory management?,Dividing memory into variable-sized logical segments.
+980,Difference between paging and segmentation?,Paging: fixed-size blocks; Segmentation: variable-size logical divisions.
+981,What is virtual memory?,Provides illusion of larger memory using disk storage.
+982,Advantages of virtual memory?,"Allows large processes, efficient memory use, multitasking, isolation."
+983,What is a semaphore?,Synchronization tool using counters to control access.
+984,Types of semaphores?,Binary (mutex) and counting.
+985,What is a mutex?,Mutual exclusion lock for one thread/process at a time.
+986,Difference between mutex and semaphore?,Mutex has ownership; semaphore may allow multiple accesses without ownership.
+987,What is deadlock?,Processes waiting indefinitely for resources held by each other.
+988,Necessary conditions for deadlock?,"Mutual exclusion, hold and wait, no preemption, circular wait."
+989,Deadlock prevention vs. avoidance?,Prevention: disallow one condition; avoidance: allocate resources safely.
+990,What is a process control block (PCB)?,"Stores process info: state, registers, PC, memory, I/O."
+991,What are process states?,"New, Ready, Running, Waiting, Terminated."
+992,What is a ready queue?,Queue of processes ready to execute.
+993,What is a waiting queue?,Queue of processes waiting for I/O or events.
+994,What is CPU scheduling?,Deciding which process gets CPU next.
+995,CPU scheduling algorithms?,"FCFS, SJF, Priority, Round Robin, Multilevel Queue, Multilevel Feedback Queue."
+996,What is FCFS scheduling?,Processes are scheduled in order of arrival.
+997,What is SJF scheduling?,Processes with the shortest burst time are scheduled first.
+998,Preemptive vs. non-preemptive scheduling?,Preemptive allows interruption; non-preemptive does not.
+999,What is Round Robin scheduling?,Each process gets a fixed time slice cyclically.
+1000,What is Priority scheduling?,Processes with higher priority execute first.
